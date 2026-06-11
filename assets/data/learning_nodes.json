@@ -1,0 +1,350 @@
+[
+  {
+    "id": "grecia_antica_cultura",
+    "path_id": "mondo",
+    "subject_id": "history",
+    "area_id": "history",
+    "module_id": "history",
+    "title": "Cultura della Grecia Antica",
+    "short_description": "Arte, filosofia e letteratura greca.",
+    "learning_objective": "Elencare i principali contributi culturali della Grecia antica.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "concept",
+    "prerequisites": [
+      "grecia_antica_organizzazione"
+    ],
+    "tags": [
+      "arte",
+      "filosofia"
+    ],
+    "reward_type": "shen",
+    "reward_amount": 20
+  },
+  {
+    "id": "grecia_antica_impact",
+    "path_id": "mondo",
+    "subject_id": "history",
+    "area_id": "history",
+    "module_id": "history",
+    "title": "Impatto della Grecia Antica",
+    "short_description": "Influenza sul mondo moderno e successivo.",
+    "learning_objective": "Spiegare l'eredità della Grecia antica nella cultura e nella politica contemporanee.",
+    "difficulty": 2,
+    "estimated_minutes": 15,
+    "node_type": "reflection",
+    "prerequisites": [
+      "grecia_antica_cultura"
+    ],
+    "tags": [
+      "influenza",
+      "eredità"
+    ],
+    "reward_type": "shen",
+    "reward_amount": 20
+  },
+  {
+    "id": "grecia_antica_organizzazione",
+    "path_id": "mondo",
+    "subject_id": "history",
+    "area_id": "history",
+    "module_id": "history",
+    "title": "Organizzazione della Grecia Antica",
+    "short_description": "Struttura politica e sociale delle polis.",
+    "learning_objective": "Descrivere le caratteristiche principali delle polis e del sistema politico greco.",
+    "difficulty": 2,
+    "estimated_minutes": 15,
+    "node_type": "concept",
+    "prerequisites": [
+      "storia_grecia_introduzione"
+    ],
+    "tags": [
+      "politica",
+      "struttura"
+    ],
+    "reward_type": "shen",
+    "reward_amount": 20
+  },
+  {
+    "id": "storia_grecia_introduzione",
+    "path_id": "mondo",
+    "subject_id": "history",
+    "area_id": "history",
+    "module_id": "history",
+    "title": "Introduzione alla Storia Greca",
+    "short_description": "Panorama generale delle civiltà greche e loro importanza.",
+    "learning_objective": "Identificare i principali centri civili e le loro caratteristiche.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "concept",
+    "prerequisites": [],
+    "tags": [
+      "civiltà",
+      "panorama"
+    ],
+    "reward_type": "shen",
+    "reward_amount": 20
+  },
+  {
+    "id": "pensiero_scientifico_apertura",
+    "path_id": "sapere",
+    "subject_id": "general",
+    "area_id": "foundations",
+    "module_id": "intro",
+    "title": "Apertura al dubbio",
+    "short_description": "Riconoscere la necessità di rimanere aperti al dubbio e alla revisione.",
+    "learning_objective": "Riconoscere l'importanza dell'apertura al dubbio nel pensiero scientifico.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "concept",
+    "prerequisites": [
+      "pensiero_scientifico_critica"
+    ],
+    "tags": [
+      "filosofia",
+      "dubbio"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "pensiero_scientifico_critica",
+    "path_id": "sapere",
+    "subject_id": "general",
+    "area_id": "foundations",
+    "module_id": "intro",
+    "title": "Critica e revisione",
+    "short_description": "Importanza della revisione critica nel pensiero scientifico.",
+    "learning_objective": "Valutare l'importanza della revisione critica nel processo scientifico.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "reflection",
+    "prerequisites": [
+      "pensiero_scientifico_metodo"
+    ],
+    "tags": [
+      "filosofia",
+      "valutazione"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "pensiero_scientifico_definizione",
+    "path_id": "sapere",
+    "subject_id": "general",
+    "area_id": "foundations",
+    "module_id": "intro",
+    "title": "Definizione di pensiero scientifico",
+    "short_description": "Descrizione del concetto di base del pensiero scientifico.",
+    "learning_objective": "Riconoscere i caratteri distintivi del pensiero scientifico rispetto ad altri modi di pensare.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "concept",
+    "prerequisites": [],
+    "tags": [
+      "filosofia",
+      "metodologia"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "pensiero_scientifico_metodo",
+    "path_id": "sapere",
+    "subject_id": "general",
+    "area_id": "foundations",
+    "module_id": "intro",
+    "title": "Metodo scientifico",
+    "short_description": "Spiegazione del processo di osservazione, ipotesi e verifica.",
+    "learning_objective": "Descrivere i passaggi principali del metodo scientifico.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "principle",
+    "prerequisites": [
+      "pensiero_scientifico_definizione"
+    ],
+    "tags": [
+      "metodologia",
+      "osservazione"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "limits_definition",
+    "path_id": "sapere",
+    "subject_id": "mathematics",
+    "area_id": "analysis",
+    "module_id": "limits",
+    "title": "Definizione di limite",
+    "short_description": "Introduzione ai concetti di limite e sua importanza in analisi matematica.",
+    "learning_objective": "Definire formalmente il concetto di limite e comprendere il suo ruolo nel calcolo infinitesimale.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "concept",
+    "prerequisites": [],
+    "tags": [
+      "matematica",
+      "analisi",
+      "calcolo"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "limits_properties",
+    "path_id": "sapere",
+    "subject_id": "mathematics",
+    "area_id": "analysis",
+    "module_id": "limits",
+    "title": "Proprietà dei limiti",
+    "short_description": "Le proprietà fondamentali dei limiti e come utilizzarle per semplificare calcoli.",
+    "learning_objective": "Applicare le proprietà dei limiti per risolvere espressioni complesse.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "principle",
+    "prerequisites": [
+      "limits_definition"
+    ],
+    "tags": [
+      "matematica",
+      "analisi",
+      "calcolo"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "limits_reflection",
+    "path_id": "sapere",
+    "subject_id": "mathematics",
+    "area_id": "analysis",
+    "module_id": "limits",
+    "title": "Riflessione sul concetto di limite",
+    "short_description": "Analisi critica e applicazioni pratiche del concetto di limite.",
+    "learning_objective": "Valutare l'importanza dei limiti in contesti reali e teorici.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "reflection",
+    "prerequisites": [
+      "limits_techniques"
+    ],
+    "tags": [
+      "matematica",
+      "analisi",
+      "calcolo"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "limits_techniques",
+    "path_id": "sapere",
+    "subject_id": "mathematics",
+    "area_id": "analysis",
+    "module_id": "limits",
+    "title": "Tecniche di calcolo dei limiti",
+    "short_description": "Metodi per calcolare limiti: sostituzione, fattorizzazione, razionalizzazione.",
+    "learning_objective": "Applicare tecniche di calcolo per risolvere limiti di base.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "method",
+    "prerequisites": [
+      "limits_properties"
+    ],
+    "tags": [
+      "matematica",
+      "analisi",
+      "calcolo"
+    ],
+    "reward_type": "xp",
+    "reward_amount": 20
+  },
+  {
+    "id": "filosofia_grande_pensatori",
+    "path_id": "se",
+    "subject_id": "philosophy",
+    "area_id": "philosophy",
+    "module_id": "philosophy",
+    "title": "Grandi Pensatori della Filosofia",
+    "short_description": "Concetti chiave di filosofi famosi e loro contributi.",
+    "learning_objective": "Riconoscere i principali filosofi e i loro contributi principali.",
+    "difficulty": 2,
+    "estimated_minutes": 20,
+    "node_type": "concept",
+    "prerequisites": [
+      "filosofia_metodo"
+    ],
+    "tags": [
+      "storico",
+      "pensatori"
+    ],
+    "reward_type": "essenza",
+    "reward_amount": 20
+  },
+  {
+    "id": "filosofia_introduzione",
+    "path_id": "se",
+    "subject_id": "philosophy",
+    "area_id": "philosophy",
+    "module_id": "philosophy",
+    "title": "Introduzione alla Filosofia",
+    "short_description": "Panoramica generale della disciplina e sua importanza.",
+    "learning_objective": "Definire il concetto di filosofia e identificare i suoi ambiti principali.",
+    "difficulty": 2,
+    "estimated_minutes": 10,
+    "node_type": "concept",
+    "prerequisites": [],
+    "tags": [
+      "base",
+      "introduzione"
+    ],
+    "reward_type": "essenza",
+    "reward_amount": 20
+  },
+  {
+    "id": "filosofia_metodo",
+    "path_id": "se",
+    "subject_id": "philosophy",
+    "area_id": "philosophy",
+    "module_id": "philosophy",
+    "title": "Metodo Filosofico",
+    "short_description": "Strumenti per analizzare e risolvere questioni filosofiche.",
+    "learning_objective": "Descrivere i principali metodi di ragionamento filosofico.",
+    "difficulty": 2,
+    "estimated_minutes": 15,
+    "node_type": "method",
+    "prerequisites": [
+      "filosofia_introduzione"
+    ],
+    "tags": [
+      "metodo",
+      "ragionamento"
+    ],
+    "reward_type": "essenza",
+    "reward_amount": 20
+  },
+  {
+    "id": "filosofia_reflessione",
+    "path_id": "se",
+    "subject_id": "philosophy",
+    "area_id": "philosophy",
+    "module_id": "philosophy",
+    "title": "Reflessione Filosofica",
+    "short_description": "Applicare il metodo filosofico a questioni quotidiane.",
+    "learning_objective": "Utilizzare il metodo filosofico per analizzare un problema concreto.",
+    "difficulty": 2,
+    "estimated_minutes": 15,
+    "node_type": "reflection",
+    "prerequisites": [
+      "filosofia_grande_pensatori"
+    ],
+    "tags": [
+      "applicazione",
+      "pratica"
+    ],
+    "reward_type": "essenza",
+    "reward_amount": 20
+  }
+]

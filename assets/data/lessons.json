@@ -1,0 +1,85 @@
+[
+  {
+    "node_id": "grecia_antica_cultura",
+    "title": "Cultura della Grecia Antica",
+    "intro": "La Grecia antica è nota per il suo patrimonio culturale che ha influenzato il mondo. Scopriamo i principali contributi in arte, filosofia e letteratura.",
+    "core_explanation": "La cultura greca si sviluppò attraverso l'arte, la filosofia e la letteratura. L'arte include sculture e architettura come il Partenone. La filosofia fu sviluppata da pensatori come Socrate, Platone e Aristotele. La letteratura si esprimeva in poesia e drammatico, con autori come Eschilo e Sofocle.",
+    "example": "L'arte greca è rappresentata da statue come la Venere di Milo, mentre la filosdeia è espressa nei dialoghi di Platone.",
+    "summary": "La cultura greca si basa su arte, filosofia e letteratura, con contributi significativi che hanno lasciato un'eredità duratura.",
+    "key_concepts": [
+      "arte greca",
+      "filosofia greca",
+      "letteratura greca"
+    ],
+    "reflection_question": "Qual è il contributo più significativo della cultura greca per la società moderna?",
+    "difficulty": 2,
+    "estimated_minutes": 10
+  },
+  {
+    "node_id": "grecia_antica_impact",
+    "title": "L'eredità della Grecia Antica",
+    "intro": "La Grecia antica ha lasciato un'impronta indelebile sul mondo moderno.",
+    "core_explanation": "La democrazia ateniese, la filosofia e l'arte greca sono radici di istituzioni politiche, sistemi educativi e valori culturali contemporanei. La divisione in città-stato ha ispirato modelli di governance e dibattiti politici.",
+    "example": "La parola 'democrazia' deriva dal greco e rappresenta il sistema politico basato sul popolo.",
+    "summary": "La Grecia antica ha plasmato la cultura e la politica moderne attraverso idee durature.",
+    "key_concepts": [
+      "Democrazia",
+      "Filosofia",
+      "Città-stato",
+      "Influenza culturale"
+    ],
+    "reflection_question": "Quali aspetti della Grecia antica ritieni più rilevanti per il mondo odierno?",
+    "difficulty": 2,
+    "estimated_minutes": 15
+  },
+  {
+    "node_id": "grecia_antica_organizzazione",
+    "title": "Struttura delle Polis",
+    "intro": "La Grecia antica era composta da polis, entità politiche e sociali autonome. Scopriamo le loro caratteristiche principali.",
+    "core_explanation": "Le polis erano città-stato indipendenti con governo, leggi e sistema giudiziario. Ogni polis aveva un'area urbana e territorio circostante, con una popolazione composta da cittadini, stranieri e schiavi. Il sistema politico variava tra democrazia, oligarchia e tirannide, a seconda del contesto storico.",
+    "example": "Atene rappresenta un esempio di democrazia diretta, dove i cittadini partecipavano ai dibattiti pubblici e prendevano decisioni collettive.",
+    "summary": "Le polis erano unità politiche e sociali autonome, con diversi sistemi di governo e una struttura complessa basata su cittadini, stranieri e schiavi.",
+    "key_concepts": [
+      "polis",
+      "governo",
+      "cittadini",
+      "schiavi",
+      "democrazia"
+    ],
+    "reflection_question": "Quali vantaggi e svantaggi potrebbero derivare da un sistema politico basato sulla partecipazione diretta dei cittadini?",
+    "difficulty": 2,
+    "estimated_minutes": 15
+  },
+  {
+    "node_id": "pensiero_scientifico_apertura",
+    "title": "L'importanza del dubbio",
+    "intro": "Il pensiero scientifico si basa sull'apertura al dubbio come pilastro fondamentale.",
+    "core_explanation": "Rimanere aperti al dubbio significa riconoscere che le conoscenze scientifiche non sono mai definitive. Questo atteggiamento permette di verificare, correggere e migliorare le teorie attraverso la critica e l'osservazione.",
+    "example": "La teoria della relatività di Einstein ha superato il dubbio iniziale e ha rivoluzionato la fisica.",
+    "summary": "L'apertura al dubbio è essenziale per lo sviluppo della scienza e per la ricerca della verità.",
+    "key_concepts": [
+      "apertura al dubbio",
+      "revisione delle teorie",
+      "verifica scientifica"
+    ],
+    "reflection_question": "Quali sono i limiti del dubbio nel pensiero scientifico?",
+    "difficulty": 2,
+    "estimated_minutes": 10
+  },
+  {
+    "node_id": "storia_grecia_introduzione",
+    "title": "Introduzione alla Storia Greca",
+    "intro": "La Grecia antica è un'importante civiltà che ha formato la base per molte culture moderne.",
+    "core_explanation": "Le civiltà greche si svilupparono lungo la costa del Mediterraneo, con centri come Atene e Sparta. Queste città erano caratterizzate da democrazia, arte e filosofia.",
+    "example": "Atene è un esempio di democrazia greca, dove i cittadini partecipavano alle decisioni pubbliche.",
+    "summary": "Le civiltà greche hanno contribuito in modo significativo alla cultura e alla politica mondiale.",
+    "key_concepts": [
+      "democrazia",
+      "città-stato",
+      "filosofia"
+    ],
+    "reflection_question": "Qual è il ruolo della democrazia nella società moderna?",
+    "difficulty": 2,
+    "estimated_minutes": 10
+  }
+]

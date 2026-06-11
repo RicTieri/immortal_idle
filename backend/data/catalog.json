@@ -1,0 +1,430 @@
+{
+  "paths": {
+    "sapere": {
+      "name": "Via del Sapere",
+      "app_path_id": "knowledge",
+      "subjects": {
+        "mathematics": {
+          "name": "Matematica",
+          "areas": {
+            "algebra_functions": {
+              "name": "Algebra e funzioni",
+              "modules": {
+                "functions": {
+                  "name": "Funzioni",
+                  "id": "functions",
+                  "achievement_title": "Dominio di Funzioni",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Funzioni.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "algebra_functions"
+            },
+            "analysis": {
+              "name": "Analisi",
+              "modules": {
+                "limits": {
+                  "name": "Limiti",
+                  "id": "limits",
+                  "achievement_title": "Dominio dei Limiti",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali sui limiti.",
+                  "icon": "functions",
+                  "reward_type": "xp"
+                },
+                "derivatives": {
+                  "name": "Derivate",
+                  "id": "derivatives",
+                  "achievement_title": "Dominio di Derivate",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Derivate.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                },
+                "integrals": {
+                  "name": "Integrali",
+                  "id": "integrals",
+                  "achievement_title": "Dominio di Integrali",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Integrali.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "analysis"
+            }
+          },
+          "id": "mathematics"
+        },
+        "physics": {
+          "name": "Fisica",
+          "areas": {
+            "mechanics": {
+              "name": "Meccanica",
+              "modules": {
+                "motion": {
+                  "name": "Moto",
+                  "id": "motion",
+                  "achievement_title": "Dominio di Moto",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Moto.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                },
+                "forces": {
+                  "name": "Forze",
+                  "id": "forces",
+                  "achievement_title": "Dominio di Forze",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Forze.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                },
+                "energy": {
+                  "name": "Energia",
+                  "id": "energy",
+                  "achievement_title": "Dominio di Energia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Energia.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "mechanics"
+            }
+          },
+          "id": "physics"
+        },
+        "chemistry": {
+          "name": "Chimica",
+          "areas": {
+            "atomic_structure": {
+              "name": "Struttura atomica",
+              "modules": {
+                "atomic_structure": {
+                  "name": "Struttura atomica",
+                  "id": "atomic_structure",
+                  "achievement_title": "Dominio di Struttura atomica",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Struttura atomica.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "atomic_structure"
+            },
+            "chemical_bonds": {
+              "name": "Legami chimici",
+              "modules": {
+                "chemical_bonds": {
+                  "name": "Legami chimici",
+                  "id": "chemical_bonds",
+                  "achievement_title": "Dominio di Legami chimici",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Legami chimici.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "chemical_bonds"
+            },
+            "reactions": {
+              "name": "Reazioni",
+              "modules": {
+                "reactions": {
+                  "name": "Reazioni",
+                  "id": "reactions",
+                  "achievement_title": "Dominio di Reazioni",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Reazioni.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "reactions"
+            }
+          },
+          "id": "chemistry"
+        },
+        "biology": {
+          "name": "Biologia",
+          "areas": {
+            "cell_biology": {
+              "name": "Biologia cellulare",
+              "modules": {
+                "cell_biology": {
+                  "name": "Biologia cellulare",
+                  "id": "cell_biology",
+                  "achievement_title": "Dominio di Biologia cellulare",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Biologia cellulare.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "cell_biology"
+            },
+            "genetics": {
+              "name": "Genetica",
+              "modules": {
+                "genetics": {
+                  "name": "Genetica",
+                  "id": "genetics",
+                  "achievement_title": "Dominio di Genetica",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Genetica.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "genetics"
+            },
+            "evolution": {
+              "name": "Evoluzione",
+              "modules": {
+                "evolution": {
+                  "name": "Evoluzione",
+                  "id": "evolution",
+                  "achievement_title": "Dominio di Evoluzione",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Evoluzione.",
+                  "icon": "workspace_premium",
+                  "reward_type": "xp"
+                }
+              },
+              "id": "evolution"
+            }
+          },
+          "id": "biology"
+        },
+        "general": {
+          "id": "general",
+          "name": "Fondamenti",
+          "areas": {
+            "foundations": {
+              "id": "foundations",
+              "name": "Fondamenti",
+              "modules": {
+                "intro": {
+                  "id": "intro",
+                  "name": "Pensiero scientifico",
+                  "achievement_title": "Dominio di Pensiero scientifico",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Pensiero scientifico.",
+                  "icon": "science",
+                  "reward_type": "xp"
+                }
+              }
+            }
+          }
+        }
+      },
+      "id": "sapere",
+      "reward_type": "xp"
+    },
+    "mondo": {
+      "name": "Via del Mondo",
+      "app_path_id": "world",
+      "subjects": {
+        "history": {
+          "name": "Storia",
+          "areas": {
+            "history": {
+              "name": "Storia",
+              "modules": {
+                "history": {
+                  "name": "Storia",
+                  "id": "history",
+                  "achievement_title": "Dominio di Storia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Storia.",
+                  "icon": "public",
+                  "reward_type": "shen"
+                }
+              },
+              "id": "history"
+            }
+          },
+          "id": "history"
+        },
+        "geography": {
+          "name": "Geografia",
+          "areas": {
+            "geography": {
+              "name": "Geografia",
+              "modules": {
+                "geography": {
+                  "name": "Geografia",
+                  "id": "geography",
+                  "achievement_title": "Dominio di Geografia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Geografia.",
+                  "icon": "workspace_premium",
+                  "reward_type": "shen"
+                }
+              },
+              "id": "geography"
+            }
+          },
+          "id": "geography"
+        },
+        "economics": {
+          "name": "Economia",
+          "areas": {
+            "economics": {
+              "name": "Economia",
+              "modules": {
+                "economics": {
+                  "name": "Economia",
+                  "id": "economics",
+                  "achievement_title": "Dominio di Economia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Economia.",
+                  "icon": "workspace_premium",
+                  "reward_type": "shen"
+                }
+              },
+              "id": "economics"
+            }
+          },
+          "id": "economics"
+        },
+        "technology": {
+          "name": "Tecnologia",
+          "areas": {
+            "technology": {
+              "name": "Tecnologia",
+              "modules": {
+                "technology": {
+                  "name": "Tecnologia",
+                  "id": "technology",
+                  "achievement_title": "Dominio di Tecnologia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Tecnologia.",
+                  "icon": "workspace_premium",
+                  "reward_type": "shen"
+                }
+              },
+              "id": "technology"
+            }
+          },
+          "id": "technology"
+        },
+        "society": {
+          "name": "Società",
+          "areas": {
+            "society": {
+              "name": "Società",
+              "modules": {
+                "society": {
+                  "name": "Società",
+                  "id": "society",
+                  "achievement_title": "Dominio di Società",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Società.",
+                  "icon": "workspace_premium",
+                  "reward_type": "shen"
+                }
+              },
+              "id": "society"
+            }
+          },
+          "id": "society"
+        }
+      },
+      "id": "mondo",
+      "reward_type": "shen"
+    },
+    "se": {
+      "name": "Via del Sé",
+      "app_path_id": "self",
+      "subjects": {
+        "philosophy": {
+          "name": "Filosofia",
+          "areas": {
+            "philosophy": {
+              "name": "Filosofia",
+              "modules": {
+                "philosophy": {
+                  "name": "Filosofia",
+                  "id": "philosophy",
+                  "achievement_title": "Dominio di Filosofia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Filosofia.",
+                  "icon": "psychology",
+                  "reward_type": "essenza"
+                }
+              },
+              "id": "philosophy"
+            }
+          },
+          "id": "philosophy"
+        },
+        "psychology": {
+          "name": "Psicologia",
+          "areas": {
+            "psychology": {
+              "name": "Psicologia",
+              "modules": {
+                "psychology": {
+                  "name": "Psicologia",
+                  "id": "psychology",
+                  "achievement_title": "Dominio di Psicologia",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Psicologia.",
+                  "icon": "workspace_premium",
+                  "reward_type": "essenza"
+                }
+              },
+              "id": "psychology"
+            }
+          },
+          "id": "psychology"
+        },
+        "ethics": {
+          "name": "Etica",
+          "areas": {
+            "ethics": {
+              "name": "Etica",
+              "modules": {
+                "ethics": {
+                  "name": "Etica",
+                  "id": "ethics",
+                  "achievement_title": "Dominio di Etica",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Etica.",
+                  "icon": "workspace_premium",
+                  "reward_type": "essenza"
+                }
+              },
+              "id": "ethics"
+            }
+          },
+          "id": "ethics"
+        },
+        "meditation": {
+          "name": "Meditazione",
+          "areas": {
+            "meditation": {
+              "name": "Meditazione",
+              "modules": {
+                "meditation": {
+                  "name": "Meditazione",
+                  "id": "meditation",
+                  "achievement_title": "Dominio di Meditazione",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Meditazione.",
+                  "icon": "workspace_premium",
+                  "reward_type": "essenza"
+                }
+              },
+              "id": "meditation"
+            }
+          },
+          "id": "meditation"
+        },
+        "literature": {
+          "name": "Letteratura",
+          "areas": {
+            "literature": {
+              "name": "Letteratura",
+              "modules": {
+                "literature": {
+                  "name": "Letteratura",
+                  "id": "literature",
+                  "achievement_title": "Dominio di Letteratura",
+                  "achievement_description": "Hai completato tutti i nodi fondamentali del modulo Letteratura.",
+                  "icon": "workspace_premium",
+                  "reward_type": "essenza"
+                }
+              },
+              "id": "literature"
+            }
+          },
+          "id": "literature"
+        }
+      },
+      "id": "se",
+      "reward_type": "essenza"
+    }
+  }
+}
